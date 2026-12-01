@@ -16,7 +16,7 @@ const family={A:"동일 지표",B:"교차 조합",C:"국면 필터",D:"복합 �
 const regimeNames={R1:"상승 초기",R2:"상승 지속",R3:"상승 둔화",R4:"횡보",R5:"하락 지속",R6:"하락 둔화·회복",U:"미확정"};
 const state={view:"rank",scope:"common",profile:"Balanced",family:"all",regime:"all",cluster:"all",mode:"research",
              id:"",page:0,asset:"SPY",signal:"EMA_IN",horizon:"4",market:"US",dimension:"regime"};
-const auxiliaryNames={RSI50:"RSI 50",MACD_ACCEL:"MACD 가속",ROC_PCTL:"ROC 백분위",
+const auxiliaryNames={RSI50:"RSI 50",REL:"26주 벤치마크 상대강도",MACD_ACCEL:"MACD 가속",ROC_PCTL:"ROC 백분위",
   CMF_SLOPE:"CMF 기울기",RSI_DIV:"RSI 다이버전스",OBV_DIV:"OBV 다이버전스",
   EMA_PERSIST:"EMA 지속",BB_SQUEEZE:"밴드 압축 후 돈치안 돌파"};
 const modeNames={STRATEGY:"40주선 전략",DCA:"정기 매수",CASH:"현금 보유"};
@@ -98,6 +98,25 @@ function detail(row) {
    <details><summary>전략 파라미터</summary>${table(["지표","설정"],Object.entries(obj.parameters).map(([k,v])=>[signalName(k),v.join(", ")]))}</details>
   </aside>`;
 }
+function overlayRanks() {
+  if (!report.overlays || state.mode==="eligible") return "";
+  const {start,asof,panels}=report.overlays;
+  const groups=panels[state.scope];
+  return `<section class="panel overlay-ranks"><h2>매물대·상대강도 전략 점수</h2>
+    <p class="note">${esc(start)} ~ ${esc(asof)} · 동일 종목·기간의 EMA 10/30 교차를 기준으로 비교한 연구 점수입니다. 비용·지연과 인접 설정을 포함합니다.</p>
+    ${Object.entries({relative:"벤치마크 상대강도",volume_profile:"매물대"}).map(([key,label])=> {
+      const rows=groups[key];
+      if (!rows.length) return `<p class="note">${label} 자료는 한국 탭에서 확인할 수 있습니다. 양 시장 공통 비교에는 미국 분봉이 필요합니다.</p>`;
+      return `<details open><summary>${label} · ${rows[0].assets}종</summary>
+        ${table(["규칙","점수","EMA 대비 CAGR","보유 대비 CAGR","EMA 대비 MDD","비용·지연 후 EMA 대비","완료 왕복"],
+        rows.map(r=>[r.entry+" / "+r.exit,num(r.score),pp(r.cagr_delta),pp(r.hold_delta),pp(r.mdd_delta),pp(r.stress_delta),num(r.trips)]))}
+      </details>`;
+    }).join("")}
+    <p class="note">상대강도는 26주 종목 수익률에서 한국 069500 또는 미국 SPY의 수익률을 뺍니다.
+    매물대는 직전 완료 20주의 1분봉 고저가에 거래량을 배분한 근사치입니다.</p>
+    <div class="tags"><a href="overlay_rankings.csv" download>추가 전략 점수 CSV</a> · <a href="overlays.json">검증 결과 JSON</a></div>
+  </section>`;
+}
 function rank() {
   const pane=report.panels[state.scope]||report.panels.common;
   const profile=report.profiles.includes(state.profile)?state.profile:"Balanced";
@@ -123,6 +142,7 @@ function rank() {
      `<button data-scope="${key}" aria-pressed="${key===state.scope}">${label}</button>`).join("")}</div>
      <div class="switch"><button data-mode="research" aria-pressed="${!valid}">연구 순위</button>
       <button data-mode="eligible" aria-pressed="${valid}">운용 적격</button></div></div>
+   ${overlayRanks()}
    <p class="note">${esc(pane.period)} · ${pane.assets.length}종 · ${pane.weeks}주. 아래 수익률과 MDD는 군집 가중 평균입니다.</p>
    <div class="filters pane">${picker("profile","점수 프로파일",Object.fromEntries(report.profiles.map(p=>[p,p])))}
    ${picker("family","전략 유형",{all:"전체",...family})}${picker("regime","국면 모델",{all:"전체",NONE:"미사용",THREE:"3국면",SIX:"6국면"})}

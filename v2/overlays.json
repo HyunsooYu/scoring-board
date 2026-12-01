@@ -1,0 +1,986 @@
+{
+  "lab": "LAB-0192",
+  "asof": "2026-09-30",
+  "start": "2025-01-06",
+  "panels": {
+    "common": {
+      "relative": [
+        {
+          "rule": "RS_BOTH",
+          "entry": "상대강도 0선 상향 교차",
+          "exit": "상대강도 0선 하향 교차",
+          "assets": 38,
+          "session_weeks": 90,
+          "trips": 83,
+          "changed_fills": 233,
+          "cagr": 0.12469898375824907,
+          "mdd": -0.12737716840142432,
+          "ema_cagr": 0.1439283617234172,
+          "hold_cagr": 0.2314468107141054,
+          "cagr_delta": -0.019229377965168118,
+          "hold_delta": -0.10674782695585631,
+          "mdd_delta": 0.018894458234418602,
+          "stress_delta": -0.01833900151338092,
+          "neighbor_deltas": [
+            -0.026717615753132945,
+            -0.02973582211292522
+          ],
+          "exposure": 0.2730584933821364,
+          "score": 34.83720817891206,
+          "score_components": {
+            "profit": 33.99822623834375,
+            "defense": 38.794949734222115,
+            "robustness": 26.717139776795,
+            "generalization": 31.57894736842105,
+            "consistency": 27.343847141865012,
+            "execution": 81.28191171511698
+          },
+          "interval": {
+            "13": {
+              "lo": -0.08369915565808451,
+              "hi": 0.037509909383800034,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.06785783759404224,
+              "hi": 0.03268032017301176,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        },
+        {
+          "rule": "RS_EXIT",
+          "entry": "EMA 상향 교차",
+          "exit": "EMA 하향 또는 상대강도 0선 하향 교차",
+          "assets": 38,
+          "session_weeks": 90,
+          "trips": 34,
+          "changed_fills": 36,
+          "cagr": 0.12403691343409745,
+          "mdd": -0.1118451254281877,
+          "ema_cagr": 0.1439283617234172,
+          "hold_cagr": 0.2314468107141054,
+          "cagr_delta": -0.01989144828931972,
+          "hold_delta": -0.10740989728000794,
+          "mdd_delta": 0.03442650120765526,
+          "stress_delta": -0.01878663732634675,
+          "neighbor_deltas": [
+            -0.04023600256899526,
+            -0.07361741404901812
+          ],
+          "exposure": 0.338102171887269,
+          "score": 32.39923201762613,
+          "score_components": {
+            "profit": 36.506636823212936,
+            "defense": 48.58958734709545,
+            "robustness": 15.606681336826625,
+            "generalization": 9.473684210526315,
+            "consistency": 29.460984364133743,
+            "execution": 84.81672331771023
+          },
+          "interval": {
+            "13": {
+              "lo": -0.03572565047548809,
+              "hi": 0.002875168290017597,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.033937516461299506,
+              "hi": 0.0016279953820563034,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        },
+        {
+          "rule": "RS_ENTRY",
+          "entry": "EMA 상향 교차와 상대강도 양수",
+          "exit": "EMA 하향 교차",
+          "assets": 38,
+          "session_weeks": 90,
+          "trips": 4,
+          "changed_fills": 54,
+          "cagr": 0.07697027599515208,
+          "mdd": -0.04469839829253193,
+          "ema_cagr": 0.1439283617234172,
+          "hold_cagr": 0.2314468107141054,
+          "cagr_delta": -0.06695808572826512,
+          "hold_delta": -0.1544765347189533,
+          "mdd_delta": 0.10157322834331102,
+          "stress_delta": -0.06400317916416326,
+          "neighbor_deltas": [
+            -0.06546385149084075,
+            -0.12051614947607273
+          ],
+          "exposure": 0.12565219714180614,
+          "score": 26.470235485011624,
+          "score_components": {
+            "profit": 8.282155220160364,
+            "defense": 73.43782426273137,
+            "robustness": 0.0,
+            "generalization": 12.63157894736842,
+            "consistency": 28.415250739724225,
+            "execution": 91.23524300679101
+          },
+          "interval": {
+            "13": {
+              "lo": -0.1301137226954028,
+              "hi": 0.013655805735951345,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.13246375175503483,
+              "hi": 0.023216358223738055,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        }
+      ],
+      "volume_profile": []
+    },
+    "kr": {
+      "relative": [
+        {
+          "rule": "RS_EXIT",
+          "entry": "EMA 상향 교차",
+          "exit": "EMA 하향 또는 상대강도 0선 하향 교차",
+          "assets": 19,
+          "session_weeks": 90,
+          "trips": 13,
+          "changed_fills": 10,
+          "cagr": 0.09716784496928807,
+          "mdd": -0.0982653145080592,
+          "ema_cagr": 0.11043304895203747,
+          "hold_cagr": 0.17617948682742587,
+          "cagr_delta": -0.013265203982749395,
+          "hold_delta": -0.0790116418581378,
+          "mdd_delta": 0.0276858918453618,
+          "stress_delta": -0.013206260633095735,
+          "neighbor_deltas": [
+            -0.012195039108797046,
+            -0.08494303090225015
+          ],
+          "exposure": 0.33528771048082134,
+          "score": 33.75191567251635,
+          "score_components": {
+            "profit": 41.41120280964516,
+            "defense": 46.55125140106839,
+            "robustness": 19.112352180690333,
+            "generalization": 6.0,
+            "consistency": 29.70468686264905,
+            "execution": 86.50730854012303
+          },
+          "interval": {
+            "13": {
+              "lo": -0.0375792722366182,
+              "hi": 0.026091651889497997,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.03511779491547222,
+              "hi": 0.01895662278034721,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        },
+        {
+          "rule": "RS_ENTRY",
+          "entry": "EMA 상향 교차와 상대강도 양수",
+          "exit": "EMA 하향 교차",
+          "assets": 19,
+          "session_weeks": 90,
+          "trips": 2,
+          "changed_fills": 24,
+          "cagr": -0.003439114127632481,
+          "mdd": -0.010397759912074162,
+          "ema_cagr": 0.11043304895203747,
+          "hold_cagr": 0.17617948682742587,
+          "cagr_delta": -0.11387216307966996,
+          "hold_delta": -0.17961860095505836,
+          "mdd_delta": 0.11555344644134684,
+          "stress_delta": -0.1081018376333385,
+          "neighbor_deltas": [
+            -0.1111751638682156,
+            -0.10059174452450788
+          ],
+          "exposure": 0.012315137009735607,
+          "score": 23.211592737321347,
+          "score_components": {
+            "profit": 0.0,
+            "defense": 76.06757616775148,
+            "robustness": 0.0,
+            "generalization": 6.0,
+            "consistency": 25.13687787065195,
+            "execution": 91.68779433411711
+          },
+          "interval": {
+            "13": {
+              "lo": -0.21096972138661826,
+              "hi": 0.03017633827488783,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.20679141204152585,
+              "hi": 0.02888073705259523,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        },
+        {
+          "rule": "RS_BOTH",
+          "entry": "상대강도 0선 상향 교차",
+          "exit": "상대강도 0선 하향 교차",
+          "assets": 19,
+          "session_weeks": 90,
+          "trips": 26,
+          "changed_fills": 81,
+          "cagr": 0.020001225601283514,
+          "mdd": -0.06489795467741874,
+          "ema_cagr": 0.11043304895203747,
+          "hold_cagr": 0.17617948682742587,
+          "cagr_delta": -0.09043182335075396,
+          "hold_delta": -0.15617826122614237,
+          "mdd_delta": 0.06105325167600225,
+          "stress_delta": -0.0803867203812043,
+          "neighbor_deltas": [
+            -0.0876808238136764,
+            -0.08806559712319313
+          ],
+          "exposure": 0.05165811427244206,
+          "score": 20.723940604681392,
+          "score_components": {
+            "profit": 2.3633331159559883,
+            "defense": 50.716357200326485,
+            "robustness": 0.0,
+            "generalization": 18.0,
+            "consistency": 26.090538424031426,
+            "execution": 91.25230774852312
+          },
+          "interval": {
+            "13": {
+              "lo": -0.18600594926067449,
+              "hi": 0.028879200287592208,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.17155700790565181,
+              "hi": 0.025464156539851873,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        }
+      ],
+      "volume_profile": [
+        {
+          "rule": "VP_ENTRY",
+          "entry": "EMA 상향 교차와 매물대 상단 위",
+          "exit": "EMA 하향 교차",
+          "assets": 4,
+          "session_weeks": 90,
+          "trips": 1,
+          "changed_fills": 9,
+          "cagr": 0.21664845825192158,
+          "mdd": -0.10143803159580958,
+          "ema_cagr": 0.24432630359259072,
+          "hold_cagr": 0.23456489504609132,
+          "cagr_delta": -0.027677845340669138,
+          "hold_delta": -0.017916436794169738,
+          "mdd_delta": 0.06838733664619062,
+          "stress_delta": -0.02267956752853817,
+          "neighbor_deltas": [
+            -0.26252436482283836,
+            -0.027677845340669138
+          ],
+          "exposure": 0.20933126333325797,
+          "score": 38.399815252611624,
+          "score_components": {
+            "profit": 27.990792700098613,
+            "defense": 66.57596919378307,
+            "robustness": 13.660216235730916,
+            "generalization": 25.0,
+            "consistency": 57.31737179033346,
+            "execution": 89.47206355291792
+          },
+          "interval": {
+            "13": {
+              "lo": -0.10701789472129918,
+              "hi": 0.049312974873553385,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.09499427529342325,
+              "hi": 0.03420674910942934,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        },
+        {
+          "rule": "VP_EXIT",
+          "entry": "EMA 상향 교차",
+          "exit": "EMA 하향 또는 매물대 POC 하향 이탈",
+          "assets": 4,
+          "session_weeks": 90,
+          "trips": 6,
+          "changed_fills": 7,
+          "cagr": 0.033672269059719984,
+          "mdd": -0.08277639355530056,
+          "ema_cagr": 0.24432630359259072,
+          "hold_cagr": 0.23456489504609132,
+          "cagr_delta": -0.21065403453287074,
+          "hold_delta": -0.20089262598637134,
+          "mdd_delta": 0.08704897468669964,
+          "stress_delta": -0.20417272513186147,
+          "neighbor_deltas": [
+            -0.19632181170830046,
+            -0.19942910493888433
+          ],
+          "exposure": 0.2136211623992651,
+          "score": 24.07748988254901,
+          "score_components": {
+            "profit": 11.438797934942919,
+            "defense": 62.359866789983805,
+            "robustness": 0.0,
+            "generalization": 15.0,
+            "consistency": 19.555212120402356,
+            "execution": 79.36711864058272
+          },
+          "interval": {
+            "13": {
+              "lo": -0.33664408565863185,
+              "hi": 0.02099925693390006,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.3376618329131373,
+              "hi": 0.016321683673391405,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        },
+        {
+          "rule": "VP_BOTH",
+          "entry": "매물대 상단 상향 돌파",
+          "exit": "매물대 POC 하향 이탈",
+          "assets": 4,
+          "session_weeks": 90,
+          "trips": 7,
+          "changed_fills": 24,
+          "cagr": 0.18724673901520605,
+          "mdd": -0.2413611505031129,
+          "ema_cagr": 0.24432630359259072,
+          "hold_cagr": 0.23456489504609132,
+          "cagr_delta": -0.05707956457738467,
+          "hold_delta": -0.04731815603088527,
+          "mdd_delta": -0.07153578226111271,
+          "stress_delta": -0.0534672254386207,
+          "neighbor_deltas": [
+            -0.11773720385653505,
+            -0.03225010652018895
+          ],
+          "exposure": 0.5980967935131605,
+          "score": 20.065795856070878,
+          "score_components": {
+            "profit": 14.221371493625302,
+            "defense": 17.780888768835837,
+            "robustness": 0.0,
+            "generalization": 15.0,
+            "consistency": 56.99482940399811,
+            "execution": 85.87447427632617
+          },
+          "interval": {
+            "13": {
+              "lo": -0.13045768454928305,
+              "hi": 0.040541520049616704,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.1257917712328686,
+              "hi": 0.030727525052484925,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        }
+      ]
+    },
+    "us": {
+      "relative": [
+        {
+          "rule": "RS_BOTH",
+          "entry": "상대강도 0선 상향 교차",
+          "exit": "상대강도 0선 하향 교차",
+          "assets": 19,
+          "session_weeks": 90,
+          "trips": 57,
+          "changed_fills": 152,
+          "cagr": 0.22939674191521464,
+          "mdd": -0.18985638212542993,
+          "ema_cagr": 0.1774236744947969,
+          "hold_cagr": 0.28671413460078493,
+          "cagr_delta": 0.051973067420417726,
+          "hold_delta": -0.05731739268557029,
+          "mdd_delta": -0.023264335207165046,
+          "stress_delta": 0.043708717354442456,
+          "neighbor_deltas": [
+            0.034245592307410505,
+            0.028593952897342692
+          ],
+          "exposure": 0.49445887249183074,
+          "score": 71.82058478196352,
+          "score_components": {
+            "profit": 88.70837291893324,
+            "defense": 27.75912427869978,
+            "robustness": 87.56424497840953,
+            "generalization": 86.66666666666667,
+            "consistency": 55.77823270776146,
+            "execution": 71.31151568171084
+          },
+          "interval": {
+            "13": {
+              "lo": -0.025000807155221128,
+              "hi": 0.10343825478321589,
+              "p_holm": 0.3375,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.028201258578593024,
+              "hi": 0.09975799419180462,
+              "p_holm": 0.31725,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        },
+        {
+          "rule": "RS_ENTRY",
+          "entry": "EMA 상향 교차와 상대강도 양수",
+          "exit": "EMA 하향 교차",
+          "assets": 19,
+          "session_weeks": 90,
+          "trips": 2,
+          "changed_fills": 30,
+          "cagr": 0.15737966611793663,
+          "mdd": -0.0789990366729897,
+          "ema_cagr": 0.1774236744947969,
+          "hold_cagr": 0.28671413460078493,
+          "cagr_delta": -0.02004400837686028,
+          "hold_delta": -0.1293344684828483,
+          "mdd_delta": 0.0875930102452752,
+          "stress_delta": -0.019904520694988034,
+          "neighbor_deltas": [
+            -0.019752539113465892,
+            -0.1404405544276376
+          ],
+          "exposure": 0.23898925727387665,
+          "score": 38.214624684373014,
+          "score_components": {
+            "profit": 35.578966864119906,
+            "defense": 70.80807235771127,
+            "robustness": 15.047739652505983,
+            "generalization": 20.0,
+            "consistency": 28.3063763912035,
+            "execution": 90.78269167946492
+          },
+          "interval": {
+            "13": {
+              "lo": -0.0640301058231513,
+              "hi": 0.031096621894372112,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.06370123273245223,
+              "hi": 0.036313923613952574,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        },
+        {
+          "rule": "RS_EXIT",
+          "entry": "EMA 상향 교차",
+          "exit": "EMA 하향 또는 상대강도 0선 하향 교차",
+          "assets": 19,
+          "session_weeks": 90,
+          "trips": 21,
+          "changed_fills": 26,
+          "cagr": 0.15090598189890683,
+          "mdd": -0.1254249363483162,
+          "ema_cagr": 0.1774236744947969,
+          "hold_cagr": 0.28671413460078493,
+          "cagr_delta": -0.026517692595890045,
+          "hold_delta": -0.1358081527018781,
+          "mdd_delta": 0.04116711056994872,
+          "stress_delta": -0.024367014019597767,
+          "neighbor_deltas": [
+            -0.06827696602919348,
+            -0.062291797195786085
+          ],
+          "exposure": 0.3409166332937166,
+          "score": 31.188476971555467,
+          "score_components": {
+            "profit": 31.60207083678071,
+            "defense": 50.62792329312253,
+            "robustness": 12.816492990201118,
+            "generalization": 13.333333333333334,
+            "consistency": 28.62665559091654,
+            "execution": 83.12613809529745
+          },
+          "interval": {
+            "13": {
+              "lo": -0.06127896382589864,
+              "hi": 0.009426597601337046,
+              "p_holm": 1.0,
+              "blocks": 6,
+              "weeks": 90
+            },
+            "26": {
+              "lo": -0.0546628678699143,
+              "hi": 0.005617737334646743,
+              "p_holm": 1.0,
+              "blocks": 3,
+              "weeks": 90
+            }
+          },
+          "status": "RESEARCH_ONLY"
+        }
+      ],
+      "volume_profile": []
+    }
+  },
+  "coverage": [
+    {
+      "asset": "069500",
+      "market": "KR",
+      "cohort": "volume_profile",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "381170",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "381170",
+      "market": "KR",
+      "cohort": "volume_profile",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "453810",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "453810",
+      "market": "KR",
+      "cohort": "volume_profile",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "229200",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "091160",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "091170",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "305720",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "360750",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "133690",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "192090",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "371160",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "371160",
+      "market": "KR",
+      "cohort": "volume_profile",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "241180",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "195930",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "195980",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "114260",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "148070",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "305080",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "132030",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "144600",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "329200",
+      "market": "KR",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "QQQ",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "GLD",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "SLV",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "XLF",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "XLE",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "SOXX",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "IYR",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "XBI",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "EEM",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "EWY",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "ITA",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "NVDA",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "TSLA",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "ISRG",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "IDXX",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "MCO",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "CME",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "V",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    },
+    {
+      "asset": "WM",
+      "market": "US",
+      "cohort": "relative",
+      "expected_weeks": 90,
+      "ready_weeks": 90,
+      "included": true
+    }
+  ],
+  "audit_days": 89855,
+  "paths": 840,
+  "data_version": "ed61f4a759050ee22b1e8c98",
+  "config_version": "338547b5100f9caafabdd48d",
+  "spec": {
+    "lab": "LAB-0192",
+    "baseline_spec": "LAB0190-indicator-strategy-scoreboard-v2.json",
+    "start": "2025-01-06",
+    "cutoff": "2026-09-30",
+    "relative": {
+      "base": 26,
+      "neighbors": [
+        20,
+        32
+      ]
+    },
+    "volume_profile": {
+      "assets": [
+        "069500",
+        "371160",
+        "381170",
+        "453810"
+      ],
+      "window": 20,
+      "bins": 48,
+      "value_area": 0.7,
+      "neighbors": [
+        {
+          "window": 16,
+          "value_area": 0.65
+        },
+        {
+          "window": 24,
+          "value_area": 0.75
+        }
+      ]
+    },
+    "baseline": {
+      "bps": 15,
+      "delay": 0,
+      "cash": 0.0
+    },
+    "stress": {
+      "bps": 50,
+      "delay": 1,
+      "cash": 0.0
+    }
+  },
+  "eligible": 0
+}
