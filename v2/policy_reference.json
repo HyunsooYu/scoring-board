@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "research_only": true,
+  "asof": "2026-09-30",
+  "start": "2025-01-06",
+  "independent_validation": false,
+  "eligible": 0,
+  "weekly_symbols": 19,
+  "weekly_minute_symbols": 19,
+  "weekly_profile_symbols": 19,
+  "exact_profile_symbols": 0,
+  "exposure_proxy_symbols": 7,
+  "status": "HISTORICAL_PROXY",
+  "replays": 20,
+  "ledger_days_verified": 8440,
+  "comparison": [
+    {
+      "scenario": "PRICE_PROXY",
+      "mode": "CONTROL",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 0,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "PRICE_PROXY",
+      "mode": "WEEKLY_RELATIVE_RANK",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 1,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "PRICE_PROXY",
+      "mode": "WEEKLY_VOLUME_PROFILE_ENTRY",
+      "net_twr_delta": 0.006525598692292522,
+      "mdd_delta": 0.0,
+      "changed_periods": 17,
+      "different_executions": 10,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "PRICE_PROXY",
+      "mode": "MONTHLY_SECONDARY_RELATIVE_FILTER",
+      "net_twr_delta": 0.004497651726594887,
+      "mdd_delta": -0.0001422413070178985,
+      "changed_periods": 3,
+      "different_executions": 9,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "COST_AND_DELAY",
+      "mode": "CONTROL",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 0,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "COST_AND_DELAY",
+      "mode": "WEEKLY_RELATIVE_RANK",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 1,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "COST_AND_DELAY",
+      "mode": "WEEKLY_VOLUME_PROFILE_ENTRY",
+      "net_twr_delta": -0.016519187317539652,
+      "mdd_delta": -0.004737242713112266,
+      "changed_periods": 17,
+      "different_executions": 9,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "COST_AND_DELAY",
+      "mode": "MONTHLY_SECONDARY_RELATIVE_FILTER",
+      "net_twr_delta": 0.0008822927239777734,
+      "mdd_delta": 7.119684032674822e-05,
+      "changed_periods": 2,
+      "different_executions": 10,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "OBSERVED_QUOTES_REQUIRED",
+      "mode": "CONTROL",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 0,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "OBSERVED_QUOTES_REQUIRED",
+      "mode": "WEEKLY_RELATIVE_RANK",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 1,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "OBSERVED_QUOTES_REQUIRED",
+      "mode": "WEEKLY_VOLUME_PROFILE_ENTRY",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 14,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "OBSERVED_QUOTES_REQUIRED",
+      "mode": "MONTHLY_SECONDARY_RELATIVE_FILTER",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 0,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "CD_FILLED_ETF_UNAVAILABLE",
+      "mode": "CONTROL",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 0,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "CD_FILLED_ETF_UNAVAILABLE",
+      "mode": "WEEKLY_RELATIVE_RANK",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 1,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "CD_FILLED_ETF_UNAVAILABLE",
+      "mode": "WEEKLY_VOLUME_PROFILE_ENTRY",
+      "net_twr_delta": 0.021618939061908593,
+      "mdd_delta": 8.096601118057212e-05,
+      "changed_periods": 15,
+      "different_executions": 1,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "CD_FILLED_ETF_UNAVAILABLE",
+      "mode": "MONTHLY_SECONDARY_RELATIVE_FILTER",
+      "net_twr_delta": -0.035133414775931016,
+      "mdd_delta": -9.224478365565947e-05,
+      "changed_periods": 4,
+      "different_executions": 13,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "PARTIAL_DEPTH_PROXY",
+      "mode": "CONTROL",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 0,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "PARTIAL_DEPTH_PROXY",
+      "mode": "WEEKLY_RELATIVE_RANK",
+      "net_twr_delta": 0.0,
+      "mdd_delta": 0.0,
+      "changed_periods": 1,
+      "different_executions": 0,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "PARTIAL_DEPTH_PROXY",
+      "mode": "WEEKLY_VOLUME_PROFILE_ENTRY",
+      "net_twr_delta": -0.00947001301423156,
+      "mdd_delta": 0.0,
+      "changed_periods": 17,
+      "different_executions": 10,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    },
+    {
+      "scenario": "PARTIAL_DEPTH_PROXY",
+      "mode": "MONTHLY_SECONDARY_RELATIVE_FILTER",
+      "net_twr_delta": -0.017452589131611074,
+      "mdd_delta": -0.0001293285196463101,
+      "changed_periods": 4,
+      "different_executions": 12,
+      "state": "INSUFFICIENT_FOR_ADOPTION"
+    }
+  ],
+  "published_data": "Historical simulated returns and research coverage; no live advice or holdings."
+}

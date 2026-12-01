@@ -23,7 +23,7 @@ const modeNames={STRATEGY:"40주선 전략",DCA:"정기 매수",CASH:"현금 보
 
 function readHash() {
   for (const [key,value] of new URLSearchParams(location.hash.slice(1))) if (Object.hasOwn(state,key)) state[key]=value;
-  if (!Object.hasOwn(pages,state.view)) state.view="rank";
+  if (!Object.hasOwn(pages,state.view)&&!(state.view==="policy"&&report?.policy_reference)) state.view="rank";
   if (!Object.hasOwn(scopes,state.scope)) state.scope="common";
 }
 function updateHash() {
@@ -193,6 +193,22 @@ function validation() {
     <p class="line note">개발 순위에서 잠근 ${report.overview.final_candidates}개 고유 후보를 이후 과거 구간에서 점검했습니다.
      전체 데이터에 선행 연구 노출이 있어 독립 최종 검증 기준은 증거 부족입니다.</p></section></div>`;
 }
+function policyReference() {
+  const r=report.policy_reference;
+  const names={WEEKLY_RELATIVE_RANK:"주간 후보 · 상대강도",WEEKLY_VOLUME_PROFILE_ENTRY:"주간 진입 · 매물대",
+    MONTHLY_SECONDARY_RELATIVE_FILTER:"월간 차순위 · 상대강도"};
+  const rows=r.comparison.filter(x=>x.scenario==="PRICE_PROXY" && x.mode in names);
+  const stress=Object.fromEntries(r.comparison.filter(x=>x.scenario==="COST_AND_DELAY").map(x=>[x.mode,x.net_twr_delta]));
+  return `<section class="panel"><h2>월간·주간 운용 참고</h2>
+    <p class="note">${esc(r.start)} ~ ${esc(r.asof)} · 동일한 공유 원화 계좌의 과거 모의 비교.
+    체결은 분봉 또는 시가 근사이며, 당시 호가·iNAV가 확인된 실행 평가와 구분합니다.</p>
+    ${stats([["주간 분봉",r.weekly_minute_symbols+" / "+r.weekly_symbols],["매물대 근사",r.weekly_profile_symbols+"종"],
+      ["기초노출 대용",r.exposure_proxy_symbols+"종"],["운용 적격",r.eligible+"개"]])}
+    ${table(["연구 대안","기준 대비 순수익","비용·지연 후 순수익 차이","기준 대비 최대낙폭","선택이 달라진 기간"],
+      rows.map(x=>[names[x.mode],pp(x.net_twr_delta),pp(stress[x.mode]),pp(x.mdd_delta),num(x.changed_periods)]))}
+    <p class="note">현재 주간 목록의 소급 연구입니다. 당시 투자 가능 목록, 독립 검증, 장기 장중 자료를 추가로 확인해야 합니다.</p>
+    <a href="policy_reference.json">연구 결과 JSON</a></section>`;
+}
 function account() {
   const data=report.portfolio;
   return `<section class="panel"><h2>원화 모의 계좌</h2><p class="note">고정 40주선 전략·정기 매수·현금 보유에 같은 납입을 적용한 세전 비교입니다. 예시 계좌 설정입니다.</p>
@@ -213,8 +229,9 @@ function coverage() {
     <div class="tags pane"><a href="strategy_rankings.csv" download>순위 CSV</a> · <a href="strategies.json" download>전략 명세</a></div></section>`;
 }
 function render() {
-  el("nav").innerHTML=Object.entries(pages).map(([key,title])=>`<button data-view="${key}" aria-selected="${state.view===key}">${title}</button>`).join("");
-  const views={rank,signals,regimes,validation,portfolio:account,live,data:coverage};
+  const visible=report.policy_reference?{...pages,policy:"운용 참고"}:pages;
+  el("nav").innerHTML=Object.entries(visible).map(([key,title])=>`<button data-view="${key}" aria-selected="${state.view===key}">${title}</button>`).join("");
+  const views={rank,signals,regimes,validation,portfolio:account,live,data:coverage,policy:report.policy_reference?policyReference:rank};
   el("content").innerHTML=(views[state.view]||rank)();
   updateHash();
   if (state.view==="signals"&&!aux) fetch("signals.json").then(r=>{if(!r.ok)throw Error();return r.json();}).then(v=>{aux=v;render();})
